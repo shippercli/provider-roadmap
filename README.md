@@ -6,7 +6,7 @@ Broaden Shipper from a panel-focused deployment tool into a provider-agnostic de
 
 ## Current coverage
 
-- Server control panels: Ploi, Laravel Forge, EasyPanel
+- Server control panels: Ploi, Laravel Forge, EasyPanel, and [VitoDeploy](https://github.com/shippercli/provider-vitodeploy) (beta, existing sites only)
 - Shared hosting panels: cPanel
 - Self-managed container app platforms: Coolify
 - Prebuilt file deployment: [FTP / FTPS 1.0.0](https://github.com/shippercli/provider-ftp/releases/tag/v1.0.0) (hosting compatibility beta)
